@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Challenge</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Quiz Challenge</h1>
+        <div id="userSection">
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <br><br>
+            <label>Roll Number:</label>
+            <input type="number" id="roll" placeholder="Enter your Roll Number">
+            <br><br>
+            <label>Section:</label>
+            <input type="text" id="section" placeholder="Enter your section">
+            <br><br>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+        <div id="quizSection">
+        <h3>1. What is the output of the following JavaScript code?</h3>
+        <p>console.log(5 === "5");</p>
+        <input type="radio" name="q1" value="a">
+        true
+        <br>
+        <input type="radio" name="q1" value="b">
+        false
+        <br>
+        <input type="radio" name="q1" value="c">
+        undefined
+        <br>
+        <input type="radio" name="q1" value="d">
+        Error
+        <br>
+        <h3>2. What is the output of the following JavaScript code?</h3>
+        <p>console.log(typeof null);</p>
+        <input type="radio" name="q2" value="a">
+        "null"
+        <br>
+        <input type="radio" name="q2" value="b">
+        "undefined"
+        <br>
+        <input type="radio" name="q2" value="c">
+        "object"
+        <br>
+        <input type="radio" name="q2" value="d">
+        "boolean"
+        <br>
+        <h3>3. Which statement correctly describes the difference between == and === in JavaScript?</h3>
+        <input type="radio" name="q3" value="a">
+        == compares only data types, while === compares only values
+        <br>
+        <input type="radio" name="q3" value="b">
+        == allows type conversion, while === compares value and type without type conversion
+        <br>
+        <input type="radio" name="q3" value="c">
+        === allows type conversion, while == does not
+        <br>
+        <input type="radio" name="q3" value="d">
+        There is no difference between == and ===
+        <br>
+        <h3>4. What is the output of the following JavaScript code?</h3>
+        <p>
+            let x = 10;<br>
+            let y = "10";<br>
+            console.log(x == y);
+        </p>
+        <input type="radio" name="q4" value="a">
+        true
+        <br>
+        <input type="radio" name="q4" value="b">
+        false
+        <br>
+        <input type="radio" name="q4" value="c">
+        undefined
+        <br>
+        <input type="radio" name="q4" value="d">
+        TypeError
+        <br>
+        <h3>5. What will the following JavaScript code output?</h3>
+        <p>
+            let a = 0;<br>
+            let b = "hello";<br>
+            console.log(a || b);
+        </p>
+        <input type="radio" name="q5" value="a">
+        0
+        <br>
+        <input type="radio" name="q5" value="b">
+        "hello"
+        <br>
+        <input type="radio" name="q5" value="true"
+        >
+        true
+        <br>
+        <input type="radio" name="q5" value="d">
+        undefined
+        <br>
+        <br><br>
+            <button onclick="submitQuiz()">Submit</button>
+            <button onclick="clearQuiz()">Clear</button>
+            <h2 id="result"></h2>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>
