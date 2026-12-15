@@ -1,3 +1,4 @@
+
 document.getElementById("quizSection").style.display = "none";
 
 function startQuiz() {
